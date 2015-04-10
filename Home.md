@@ -1,0 +1,1 @@
+iterms2 autocomplete:http://code-worrier.com/blog/autocomplete-git/
